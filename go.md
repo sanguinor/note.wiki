@@ -1,2 +1,2 @@
-* [systematic learning](http://c.biancheng.net/golang/intro/)
+* [c.biancheng.net](http://c.biancheng.net/golang/intro/)
 * [studygolang](https://studygolang.com)
