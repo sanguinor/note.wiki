@@ -32,7 +32,7 @@ OK
 
 **INCR** to atomically increment a number stored at a given key
 
-```reds
+```redis
 > SET age 17
 OK
 > INCR age
@@ -45,7 +45,7 @@ OK
 
 **EXISTS** to show how many elements exist
 
-```reds
+```redis
 > SETNX foo "bar"
 > SETNX bar "foo"
 > KEYS
