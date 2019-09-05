@@ -27,6 +27,12 @@ git add --ignore-removal . //changes from all tracked and untracked files for cu
 git add -u //update tracked files (modified and deleted) except new
 ```
 
+### git undo add changes
+```
+git reset .
+git reset <filename>
+```
+
 ### commit changes to HEAD
 
 ```
